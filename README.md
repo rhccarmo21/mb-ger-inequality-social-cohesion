@@ -1,3 +1,43 @@
+# German Inequality and Social Cohesion
+
+## Project overview
+
+Distribution of German economic and social gains, 1990–2017.
+
+## Research or development question
+
+How inclusive was economic growth across regions and genders?
+
+## Objectives and proposed methodology
+
+Compare historical inequality and social indicators; reconcile overlap with related German studies.
+
+## Data and evidence
+
+Source versions, access conditions, variable definitions and provenance must be recorded before analytical claims are made.
+
+## Repository structure
+
+The local laboratory baseline reserves `data/`, `src/`, `notebooks/`, `scripts/`, `tests/`, `docs/` and `reports/`. Existing project-specific directories may coexist. Empty directories may not appear in Git.
+
+## Reproducibility and limitations
+
+Execution instructions, dependencies, data availability and validation results require confirmation against the selected code revision. No new results or verified execution are claimed by this documentation update.
+
+## Project status
+
+Documented project scope — implementation and reproducibility not independently verified in this editorial pass.
+
+## Licensing
+
+Consult the applicable repository license and third-party data terms; this README grants no additional rights.
+
+---
+
+## Historical project documentation
+
+The following material reproduces the previously published README in its original language. It records historical project descriptions, methods, reported results and execution instructions, not a new validation. Where it conflicts with the current overview, the discrepancy remains open for project-level review. Historical claims, links, commands and dependencies have not been independently verified.
+
 # Projeto: Desigualdade e Coesão Social – Alemanha (1990–2017)
 
 ## 📌 Sobre o Projeto
@@ -55,4 +95,3 @@ Os scripts Python serão estruturados para:
 
 ## 📝 Observações Finais
 Este projeto visa fornecer uma análise detalhada da desigualdade e coesão social na Alemanha, integrando dados econômicos e sociais para entender se o crescimento econômico foi sustentável também do ponto de vista humano.
-
